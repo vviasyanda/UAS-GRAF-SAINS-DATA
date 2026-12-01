@@ -1,0 +1,93 @@
+# Prediksi Hubungan Prasyarat Antarmata Kuliah Menggunakan Graph Neural Network
+
+Proyek Ujian Akhir Semester (UAS) Graf Sains Data  
+S1 Sains Data – Universitas Negeri Surabaya  
+2026
+
+## Anggota Kelompok
+
+| Nama | NIM |
+|------|-----|
+| Diva Cahya Fatikhah | 23031554206 |
+| Rosdiana Vivia Syandana | 23031554171 |
+| Eka Arinda Wulandari | 23031554185 |
+| Ilham Akbar S | 23031554044 |
+
+## Deskripsi Proyek
+
+Proyek ini bertujuan mengembangkan model Graph Neural Network (GNN) untuk mendukung evaluasi struktur kurikulum perguruan tinggi.
+
+Mata kuliah direpresentasikan sebagai node, sedangkan hubungan prasyarat wajib dan alternatif direpresentasikan sebagai edge. Melalui pendekatan Multi-relational Link Prediction, model diharapkan dapat menemukan kandidat hubungan prasyarat baru dan membantu meninjau hubungan prasyarat yang sudah tercatat.
+
+Hasil prediksi digunakan sebagai bahan pertimbangan bagi pengelola program studi dalam mengevaluasi kurikulum.
+
+## Tujuan Proyek
+
+- Membangun Knowledge Graph berdasarkan hubungan prasyarat antarmata kuliah.
+- Mengembangkan model GNN untuk memprediksi keberadaan dan jenis hubungan prasyarat.
+- Membandingkan performa beberapa model.
+- Menghasilkan rekomendasi dan visualisasi hubungan prasyarat antarmata kuliah.
+
+## Dataset
+
+Dataset diperoleh dari repositori Mendeley Data.
+
+Sumber: [Mendeley Data](https://data.mendeley.com/datasets/fs2hvkps7z/1)
+
+Dataset awal terdiri dari:
+
+| Karakteristik | Jumlah |
+|---|---:|
+| Perguruan tinggi | 13 |
+| Edisi katalog | 32 |
+| Catatan mata kuliah | 51.858 |
+| Catatan hubungan prasyarat | 39.709 |
+
+File utama yang digunakan:
+
+- `courses.csv` — Informasi mata kuliah.
+- `prereq_edges.csv` — Informasi hubungan prasyarat.
+- `datasets.json` — Metadata dataset.
+
+## Desain Graf
+
+- Jenis graf: Multi-relational Directed Graph
+- Jenis node: Mata kuliah
+- Jenis edge:
+  - Required Prerequisite (prasyarat wajib)
+  - Alternative Prerequisite (prasyarat alternatif)
+- Fitur node:
+  - Title
+  - Description
+  - Credits
+  - Subject
+
+## Metode
+
+Model yang direncanakan dalam proyek ini adalah:
+
+1. Multilayer Perceptron (MLP)
+2. GraphSAGE
+3. Relation-aware GraphSAGE
+
+Ketiga model akan dibandingkan untuk mengetahui pengaruh penggunaan struktur graf dan pembedaan jenis hubungan terhadap hasil prediksi.
+
+## Metrik Evaluasi
+
+- Accuracy
+- Precision
+- Recall
+- Macro F1-score
+- ROC-AUC
+
+## Teknologi
+
+- Python
+- Pandas
+- NumPy
+- NetworkX
+- PyTorch
+- PyTorch Geometric
+- Scikit-learn
+- Matplotlib
+- Jupyter Notebook / Google Colab
