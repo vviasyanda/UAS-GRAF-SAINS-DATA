@@ -1,8 +1,7 @@
 # Prediksi Hubungan Prasyarat Antarmata Kuliah Menggunakan Graph Neural Network
 
 Proyek Ujian Akhir Semester (UAS) Graf Sains Data  
-S1 Sains Data – Universitas Negeri Surabaya  
-2026
+S1 Sains Data – Kelompok 7 2023D
 
 ## Anggota Kelompok
 
