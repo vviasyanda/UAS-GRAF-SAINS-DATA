@@ -82,14 +82,15 @@ Ketiga model akan dibandingkan untuk mengetahui pengaruh penggunaan struktur gra
 
 ## Teknologi
 
-![Python](https://img.shields.io/badge/Python-7895B2?style=flat)
-![Pandas](https://img.shields.io/badge/Pandas-9785BA?style=flat)
-![NumPy](https://img.shields.io/badge/NumPy-70A9A1?style=flat)
-![NetworkX](https://img.shields.io/badge/NetworkX-91A982?style=flat)
-![PyTorch](https://img.shields.io/badge/PyTorch-CE8275?style=flat)
-![PyTorch Geometric](https://img.shields.io/badge/PyTorch%20Geometric-B78DAF?style=flat)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-D5A373?style=flat)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-789BA8?style=flat)
-![Google Colab](https://img.shields.io/badge/Google%20Colab-C5AD68?style=flat)
+<picture><img alt="Python" src="https://img.shields.io/badge/Python-7895B2?style=flat"></picture>
+<picture><img alt="Pandas" src="https://img.shields.io/badge/Pandas-9785BA?style=flat"></picture>
+<picture><img alt="NumPy" src="https://img.shields.io/badge/NumPy-70A9A1?style=flat"></picture>
+<picture><img alt="NetworkX" src="https://img.shields.io/badge/NetworkX-91A982?style=flat"></picture>
+<picture><img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-CE8275?style=flat"></picture>
+<picture><img alt="PyTorch Geometric" src="https://img.shields.io/badge/PyTorch%20Geometric-B78DAF?style=flat"></picture>
+<picture><img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-D5A373?style=flat"></picture>
+<picture><img alt="Matplotlib" src="https://img.shields.io/badge/Matplotlib-789BA8?style=flat"></picture>
+<picture><img alt="Google Colab" src="https://img.shields.io/badge/Google%20Colab-C5AD68?style=flat"></picture>
+
 
   
