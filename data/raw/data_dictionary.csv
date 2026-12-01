@@ -1,0 +1,41 @@
+file,field,type,description,allowed_values
+courses.csv,institution,string,Full institution name,
+courses.csv,dataset,string,Dataset identifier slug@edition,
+courses.csv,edition,string,Catalog edition (academic year),
+courses.csv,unit,string,College or department,
+courses.csv,code,string,Course code as printed in this edition,
+courses.csv,canonical_code,string,Stable within-institution identity across editions; use for longitudinal work,
+courses.csv,subject,string,Subject prefix,
+courses.csv,disclosure_cohort,string,Selective-disclosure annotation,'' | disclosure_onset@<edition> | program_entry@<edition>
+courses.csv,title,string,Course title,
+courses.csv,title_ar,string,Course title in Arabic (where published),
+courses.csv,credits,number,Credit value,
+courses.csv,lecture_hours,number,Lecture contact hours (where labelled),
+courses.csv,tutorial_hours,number,Tutorial contact hours (where labelled),
+courses.csv,lab_hours,number,Lab contact hours (where labelled),
+courses.csv,contact_raw,string,Raw contact-hour string as printed,
+courses.csv,description,string,Course description,
+courses.csv,description_ar,string,Arabic description (where published),
+courses.csv,prerequisites_raw,string,Prerequisite text exactly as printed,
+courses.csv,corequisites_raw,string,Corequisite text exactly as printed,
+courses.csv,n_prereq_groups,integer,Number of conjunctive groups in the parsed expression,
+courses.csv,n_prereq_edges,integer,Number of prerequisite relations emitted,
+courses.csv,n_alt_groups,integer,Number of groups containing an alternative,
+courses.csv,n_concurrent,integer,Number of concurrent (corequisite-timed) relations,
+courses.csv,conditions,string,Non-course conditions attached to the requirement,
+courses.csv,prereq_source,string,How the prerequisite expression was obtained,'' | grammar | claude | unresolved
+courses.csv,notation_quality,string,Notation-quality annotation of the source edition,'' | expressive | degraded-flat-list
+courses.csv,prereq_comparable,boolean,Whether prerequisite notation is comparable across editions,True | False
+courses.csv,prereq_operator_stated,boolean,Whether the printed text states its boolean operator,True | False
+courses.csv,source,string,Retrieval method for the record,markdown | kau-nextjs-payload | kfupm-bulletin | uob-study-plan-pdf | html-webfetch | pdf-text | banner | pdf-ocr | ku-department-pages | uob-vision-extract | ksu-cs-html
+courses.csv,source_url,string,Source location,
+courses.csv,parse_warnings,string,Repairs and warnings raised while parsing,
+prereq_edges.csv,institution,string,Institution the relation belongs to,
+prereq_edges.csv,dataset,string,Dataset identifier slug@edition,
+prereq_edges.csv,edition,string,Catalog edition,
+prereq_edges.csv,source_prereq,string,The prerequisite course code,
+prereq_edges.csv,target_course,string,The course that carries the requirement,
+prereq_edges.csv,group_index,integer,Conjunctive group index; same index within a target = alternatives,
+prereq_edges.csv,is_alternative,integer,1 if one of several alternatives in its group; 0 if a sole obligation,0 | 1
+prereq_edges.csv,timing,string,Requirement timing,before | concurrent | before_or_concurrent
+prereq_edges.csv,min_grade,string,Minimum grade attached to the relation (where stated),'' | D | C | C+ | B | P | <gpa>
