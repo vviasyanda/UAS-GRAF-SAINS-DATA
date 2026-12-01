@@ -5,12 +5,13 @@ S1 Sains Data – Kelompok 7 2023D
 
 ## Anggota Kelompok
 
-| Nama | NIM |
-|------|-----|
-| Diva Cahya Fatikhah | 23031554206 |
-| Rosdiana Vivia Syandana | 23031554171 |
-| Eka Arinda Wulandari | 23031554185 |
-| Ilham Akbar S | 23031554044 |
+| Nama | NIM | GitHub |
+|---|---|---|
+| Diva Cahya Fatikhah | 23031554206 | [@divacahya21](https://github.com/divacahya21) |
+| Rosdiana Vivia Syandana | 23031554171 | [@vviasyanda] (https://github.com/vviasyanda)|
+| Eka Arinda Wulandari | 23031554185 | [@ekaarinda](https://github.com/ekaarinda) |
+| Ilham Akbar S | 23031554044 | [@ilham1601] (https://github.com/ilham1601) |
+
 
 ## Deskripsi Proyek
 
