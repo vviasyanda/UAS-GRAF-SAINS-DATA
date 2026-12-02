@@ -10,7 +10,7 @@ S1 Sains Data – Kelompok 7 2023D
 | Diva Cahya Fatikhah | 23031554206 | [@divacahya21](https://github.com/divacahya21) |
 | Rosdiana Vivia Syandana | 23031554171 | [@vviasyanda](https://github.com/vviasyanda) |
 | Eka Arinda Wulandari | 23031554185 | [@ekaarinda](https://github.com/ekaarinda) |
-| Ilham Akbar S | 23031554044 | [@ilham.1629](https://github.com/ilham1629) |
+| Ilham Akbar S | 23031554044 | [@ilham1629](https://github.com/ilham1629) |
 
 
 ## Deskripsi Proyek
