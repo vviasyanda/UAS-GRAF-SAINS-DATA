@@ -1,0 +1,27 @@
+{
+    "strategy": "rotating_stratified_5_fold_masking",
+    "num_folds": 5,
+    "seed": 42,
+    "stratification": "y",
+    "epoch_start": 0,
+    "target_fold_rule": "epoch % num_folds",
+    "training_context": "positive_edges_other_folds",
+    "evaluation_context": "all_training_positive_edges",
+    "message_passing_direction": "source_to_target",
+    "neighbor_aggregation": "incoming",
+    "add_reverse_edges": false,
+    "include_negative_edges": false,
+    "num_nodes": 14480,
+    "num_training_pairs": 14478,
+    "num_evaluation_context_edges": 7239,
+    "edge_type_mapping": {
+        "mandatory": 0,
+        "alternative": 1
+    },
+    "target_label_mapping": {
+        "unrecorded": 0,
+        "mandatory": 1,
+        "alternative": 2
+    },
+    "train_pairs_sha256": "ec8f3bcfb63674c1e68ce2f5cd7a6e5bc1e9957f23d81459a8f861fa9e91f283"
+}

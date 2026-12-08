@@ -1,0 +1,84 @@
+{
+    "project": "Prediksi Hubungan Prasyarat Antarmata Kuliah Menggunakan Graph Neural Network",
+    "dataset_doi": "10.17632/fs2hvkps7z.1",
+    "task": "multi_relational_link_prediction",
+    "learning_setting": "transductive",
+    "directed_graph": true,
+    "seed": 42,
+    "graph": {
+        "num_catalogs": 9,
+        "num_nodes": 14480,
+        "num_positive_edges": 10342,
+        "num_mandatory_edges": 7414,
+        "num_alternative_edges": 2928,
+        "num_negative_pairs": 10342,
+        "num_total_pairs": 20684
+    },
+    "node_features": {
+        "text_dim": 384,
+        "text_encoder_frozen": true,
+        "text_strategy": "chunking_weighted_mean_pooling",
+        "text_l2_normalized": true,
+        "num_subjects": 552,
+        "subject_embedding_dim": 16,
+        "subject_embedding_trainable": true,
+        "credit_dim": 1,
+        "model_input_dim": 401
+    },
+    "splitting": {
+        "ratio": [
+            0.7,
+            0.15,
+            0.15
+        ],
+        "stratification": "dataset_and_label",
+        "train_pairs": 14478,
+        "val_pairs": 3102,
+        "test_pairs": 3104
+    },
+    "negative_sampling": {
+        "strategy": "random_within_catalog",
+        "negative_positive_ratio": "1:1",
+        "fixed_samples": true,
+        "exclude_known_pairs": true,
+        "exclude_self_loops": true
+    },
+    "graph_context": {
+        "strategy": "rotating_stratified_5_fold_masking",
+        "num_folds": 5,
+        "stratification": "y",
+        "evaluation_context_edges": 7239,
+        "direction": "prerequisite_to_target",
+        "aggregation": "incoming",
+        "reverse_edges": false,
+        "negative_edges_in_context": false
+    },
+    "label_mapping": {
+        "0": "Tidak tercatat",
+        "1": "Wajib",
+        "2": "Alternatif"
+    },
+    "edge_type_mapping": {
+        "0": "Wajib",
+        "1": "Alternatif"
+    },
+    "file_checksums_sha256": {
+        "node_map.csv": "9807b91fbe70951eb760f2bdbd06c3e356c28cb038a71cc8e5a6a851c4f57e1c",
+        "edges_mapped.csv": "ea54b270d1fb3fb320343b51782277c37c535f212d50dac826098648e9a32103",
+        "clean_text.csv": "e2c994fde97620530e8d5dbfdbca0a4d89aa7b3608d85f2b024b47c12a2c45c6",
+        "text_x.npy": "86d96eb30eb69fa52664140bdc57b6ef23279fe3bc9ba510f1e9a17b276fd1b9",
+        "text_embedding_config.json": "885a92f1be739e935010cf0a6d909d59eece1b1bd54bc2ca08fdb2bf6049b422",
+        "subject_id.npy": "01f11f37bc9c34e24d0fdac63c4ec0e3eec1add43dbafb01c8421a9128c81898",
+        "subject_vocab.json": "70382a57c9940ff690edb9ae201680ad205436e485515631f352e044e1cf8d46",
+        "credit_x.npy": "2b9186d3e5460b459a58b684190225b068c60f3e64603e0315d531a2353c80d5",
+        "credit_scaler.json": "1168247c1ddc879780c3e89020c374db12619c09fc07f8a0893a768fc6d27c62",
+        "train_positive.csv": "bcdee582dd9a15690ad73ee2ede7ba3fe4d59e4c42c8ac6195149e3ac95dfca0",
+        "val_positive.csv": "28f8a23980755f03a756116b63f9cc67c79b5407df273ac453d3cf219a61d6c0",
+        "test_positive.csv": "61092ff7e618fa896a5d38076ecbdf0bab1a84c5a27a11ee7dc6e6f1e3d312e6",
+        "train_pairs.csv": "ec8f3bcfb63674c1e68ce2f5cd7a6e5bc1e9957f23d81459a8f861fa9e91f283",
+        "val_pairs.csv": "6bb9b6cadd2fb4e29ad66db6f4a0d800a380ebd0f823e3500ad3e2154576a5e6",
+        "test_pairs.csv": "15d905ba481d346b7422fb6b4a89ec6106f6e28ec9d44369b3fed530773a54f6",
+        "known_pairs_mapped.csv": "afc611d47728273016c17763c58edb026c58e354df9b2d0d22cf78c34d847373",
+        "graph_context_config.json": "aa26d4d46e744ee221dd850f705c3205f69e93d78dd9fde8307d3135dd78c21a"
+    }
+}

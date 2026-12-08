@@ -1,0 +1,16 @@
+{
+    "imputation_method": "median",
+    "scaling_method": "min_max",
+    "fit_scope": "positive_training_edge_endpoints",
+    "jumlah_node_fitting": 7000,
+    "median": 3.0,
+    "min": 0.0,
+    "max": 30.0,
+    "scale": 0.03333333333333333,
+    "offset": 0.0,
+    "clip": false,
+    "jumlah_kredit_diimputasi": 34,
+    "jumlah_di_luar_rentang": 0,
+    "train_positive_sha256": "bcdee582dd9a15690ad73ee2ede7ba3fe4d59e4c42c8ac6195149e3ac95dfca0",
+    "dtype": "float32"
+}
