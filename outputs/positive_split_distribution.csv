@@ -1,0 +1,4 @@
+split,Wajib,Alternatif,Total,Persentase data
+Training,5190,2049,7239,70.0
+Validation,1112,439,1551,15.0
+Testing,1112,440,1552,15.01

@@ -1,0 +1,28 @@
+Keterangan,Nilai
+Jumlah perguruan tinggi,9.0
+Jumlah katalog,9.0
+Jumlah node,14480.0
+Jumlah edge positif,10342.0
+Hubungan wajib,7414.0
+Hubungan alternatif,2928.0
+Kemungkinan pasangan,30261042.0
+Density (%),0.034176
+Sparsity (%),99.965824
+Isolated nodes,6020.0
+Judul dan deskripsi,13745.0
+Judul saja,735.0
+Jumlah chunk teks,17244.0
+Token isi hilang akibat chunking,0.0
+Dimensi text embedding,384.0
+Jumlah kategori subject,552.0
+Dimensi subject embedding,16.0
+Jumlah kredit diimputasi,34.0
+Dimensi fitur kredit,1.0
+Dimensi input model,401.0
+Jumlah pasangan negatif,10342.0
+Jumlah seluruh pasangan,20684.0
+Pasangan training,14478.0
+Pasangan validation,3102.0
+Pasangan testing,3104.0
+Jumlah fold training,5.0
+Edge context evaluasi,7239.0

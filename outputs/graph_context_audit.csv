@@ -1,0 +1,6 @@
+fold_id,jumlah_context,context_wajib,context_alternatif,jumlah_target,overlap_target,overlap_validation,overlap_testing,negatif_context,node_tanpa_in_neighbor
+0,5791,4152,1639,2896,0,0,0,0,9912
+1,5791,4152,1639,2896,0,0,0,0,9906
+2,5791,4152,1639,2896,0,0,0,0,9904
+3,5792,4152,1640,2895,0,0,0,0,9900
+4,5791,4152,1639,2895,0,0,0,0,9882

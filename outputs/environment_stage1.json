@@ -1,0 +1,71 @@
+{
+  "stage": "1_environment",
+  "git_commit": "65ea7112802994d560646732b95bd86f36f8b000",
+  "dataset_doi": "10.17632/fs2hvkps7z.1",
+  "dataset_version": 1,
+  "seed": 42,
+  "python": "3.13.18",
+  "device": "cpu",
+  "torch_cuda_version": null,
+  "library_versions": {
+    "pandas": "2.2.3",
+    "numpy": "2.4.6",
+    "networkx": "3.7",
+    "matplotlib": "3.10.0",
+    "seaborn": "0.13.2",
+    "scikit-learn": "1.6.1",
+    "sentence-transformers": "5.7.0",
+    "torch": "2.14.1+cpu"
+  },
+  "audit_files": [
+    {
+      "file": "candidate_nodes.csv",
+      "baris": 14480,
+      "kolom": 31,
+      "sesuai_shape": true,
+      "sha256": "8b1dd209138d2284d29994c835a2dd939e6a6187e282775f59e951f80e263bf9"
+    },
+    {
+      "file": "candidate_edges.csv",
+      "baris": 10342,
+      "kolom": 9,
+      "sesuai_shape": true,
+      "sha256": "de8cbaef52573825af5a88c36b4aff2585f95e902f39fa4f39641c4f3b15ea0e"
+    },
+    {
+      "file": "candidate_groups.csv",
+      "baris": 10412,
+      "kolom": 9,
+      "sesuai_shape": true,
+      "sha256": "a669cd9e31c209710caf2f5c0930d7a771ad2f625b29987a97549d931bcf69ac"
+    },
+    {
+      "file": "known_pairs_exclude_negatives.csv",
+      "baris": 14556,
+      "kolom": 3,
+      "sesuai_shape": true,
+      "sha256": "05f89256f5a11058a1b2695bd2c2c546ab581c07dcb627e817f449ac2dba37e8"
+    },
+    {
+      "file": "quarantine_cycles.csv",
+      "baris": 2,
+      "kolom": 3,
+      "sesuai_shape": true,
+      "sha256": "62b33dee2469bb8ef7533d2de2b88374ef89823b70f28550f71e33953987541a"
+    },
+    {
+      "file": "catalog_audit.csv",
+      "baris": 32,
+      "kolom": 19,
+      "sesuai_shape": true,
+      "sha256": "48fea7a2ef9b47bdb3b6bac1bb257f0381aab1ec576a1971ed93f00e4c855b14"
+    },
+    {
+      "file": "selected_catalog_stats.csv",
+      "baris": 9,
+      "kolom": 14,
+      "sesuai_shape": true,
+      "sha256": "338c3546cd818b2f2faaa932283222939780ac4013b1282e5dee4eef5589f788"
+    }
+  ]
+}
