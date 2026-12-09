@@ -62,15 +62,29 @@ File utama yang digunakan:
   - Credits
   - Subject
 
+
 ## Metode
 
-Model yang direncanakan dalam proyek ini adalah:
+Proyek ini menggunakan pendekatan *Multi-relational Link Prediction* untuk memprediksi tiga kelas hubungan prasyarat antarmata kuliah:
 
-1. Multilayer Perceptron (MLP)
-2. GraphSAGE
-3. Relation-aware GraphSAGE
+- Kelas 0: Tidak tercatat sebagai hubungan prasyarat
+- Kelas 1: Required Prerequisite (prasyarat wajib)
+- Kelas 2: Alternative Prerequisite (prasyarat alternatif)
 
-Ketiga model akan dibandingkan untuk mengetahui pengaruh penggunaan struktur graf dan pembedaan jenis hubungan terhadap hasil prediksi.
+Tiga arsitektur model yang digunakan dalam proyek ini:
+
+1. **Multi-Layer Perceptron (MLP)** — Model baseline yang menggunakan fitur pasangan mata kuliah tanpa message passing.
+2. **GraphSAGE Standar** — Model baseline yang memanfaatkan struktur graf melalui agregasi informasi node tetangga.
+3. **Relation-aware GraphSAGE** — Model utama yang dirancang untuk membedakan jenis hubungan prasyarat dalam proses agregasi graf.
+
+Baseline MLP dan GraphSAGE telah diimplementasikan dan dievaluasi pada data validasi. Pengembangan dan evaluasi final Relation-aware GraphSAGE menjadi bagian tahap berikutnya.
+
+
+Pelatihan baseline menggunakan pembagian lima fold pada data training. Khusus GraphSAGE, hubungan positif di luar fold target digunakan sebagai konteks graf untuk message passing, sedangkan fold target digunakan sebagai pasangan yang diprediksi.
+
+Pada MLP, dilakukan dua eksperimen. Eksperimen pertama menggunakan prosedur training awal tanpa class weighting, sedangkan eksperimen kedua menggunakan seluruh lima fold per epoch dan class-weighted cross-entropy untuk menangani ketidakseimbangan kelas.
+
+GraphSAGE standar dilatih menggunakan lima fold per epoch dengan class-weighted cross-entropy. Pemilihan checkpoint terbaik dilakukan berdasarkan nilai Macro F1-score pada validation set.
 
 ## Metrik Evaluasi
 
@@ -79,6 +93,26 @@ Ketiga model akan dibandingkan untuk mengetahui pengaruh penggunaan struktur gra
 - Recall
 - Macro F1-score
 - ROC-AUC
+
+
+## Hasil Eksperimen Sementara
+
+Hasil MLP yang ditampilkan merupakan eksperimen kedua, yaitu model terbaik setelah penyesuaian prosedur training. Pada eksperimen pertama, MLP memperoleh Macro F1-score validasi sebesar 0.2222, sedangkan pada eksperimen kedua meningkat menjadi 0.7435.
+
+
+| Metrik | MLP | GraphSAGE |
+|---|---:|---:|
+| Accuracy | 0.7563 | 0.7834 |
+| Macro Precision | 0.7329 | 0.7650 |
+| Macro Recall | 0.7587 | 0.7963 |
+| Macro F1-score | 0.7435 | 0.7771 |
+| ROC-AUC OvR | 0.8967 | 0.9134 |
+| Best Epoch | 71 | 97 |
+
+GraphSAGE memperoleh Macro F1-score validasi yang lebih tinggi dibandingkan MLP, yaitu 0.7771 berbanding 0.7435. Hasil ini menunjukkan manfaat penggunaan informasi struktur graf pada konfigurasi eksperimen yang diuji.
+
+Perbandingan dengan Relation-aware GraphSAGE dan evaluasi pada test set akan dilakukan pada tahap evaluasi final.
+
 
 ## Teknologi
 
