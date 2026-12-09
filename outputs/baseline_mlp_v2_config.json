@@ -1,0 +1,15 @@
+{
+  "model": "BaselineMLP",
+  "experiment": "v2_weighted_ce_five_folds_per_epoch",
+  "seed": 42,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "dropout": 0.2,
+  "max_epochs": 100,
+  "patience": 15,
+  "folds_per_epoch": 5,
+  "class_weighting": true,
+  "best_epoch": 71,
+  "best_val_macro_f1": 0.7434574593002211,
+  "evaluation_split": "validation"
+}

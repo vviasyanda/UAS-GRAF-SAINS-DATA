@@ -1,0 +1,3 @@
+Eksperimen,Class Weighting,Fold per Epoch,Epoch Terbaik,Epoch Berhenti,Best Val Macro F1
+MLP Awal,Tidak,1,1,16,0.2222222222222222
+MLP Weighted,Ya,5,71,86,0.7434574593002211
