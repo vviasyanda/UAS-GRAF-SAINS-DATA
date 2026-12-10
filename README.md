@@ -38,7 +38,7 @@ Setelah pemilihan katalog, pemeriksaan integritas, dan konstruksi dataset, diper
 
 | Karakteristik data eksperimen | Jumlah |
 |---|---:|
-| Perguruan tinggi / katalog terpilih | 9 / 9 |
+| Katalog terpilih | 9 |
 | Node mata kuliah | 14.480 |
 | Edge prasyarat wajib | 7.414 |
 | Edge prasyarat alternatif | 2.928 |
@@ -81,16 +81,18 @@ Pada **GraphSAGE**, training menggunakan *rotating stratified 5-fold masking*: p
 
 ## Alur Pengerjaan dan Notebook
 
+> **Catatan penamaan:** Tautan notebook baseline di bawah menggunakan nama baru `Kel7_Graf_Baseline_MLP.ipynb` dan `Kel7_Graf_Baseline_GraphSAGEStandar.ipynb`. Pastikan kedua file sudah di-*rename* pada branch `main` sebelum menggunakan README ini.
+
 | Tahap | Notebook / keluaran | Cakupan |
 |---|---|---|
 | 1. Preprocessing & EDA | [`Kel7_Graf_Preprocessing_EDA.ipynb`](notebooks/Kel7_Graf_Preprocessing_EDA.ipynb) | Audit katalog, duplikasi dan identitas, validasi relasi, seleksi katalog, pemeriksaan siklus, EDA awal. |
 | 2. Data Preparation & Graph Construction | [`Kel7_ Graf_Data_Preparation.ipynb`](notebooks/Kel7_%20Graf_Data_Preparation.ipynb) | Pemetaan node/edge, analisis graf, pembersihan teks, embedding, encoding subject/kredit, negative sampling, split dan graf konteks. |
-| 3. Baseline MLP | [`03_Baseline_MLP.ipynb`](notebooks/03_Baseline_MLP.ipynb) | Dua eksperimen MLP, training/validation, evaluasi, visualisasi, dan checkpoint. |
-| 4. Baseline GraphSAGE | [`04_Baseline_GraphSAGE.ipynb`](notebooks/04_Baseline_GraphSAGEStandart.ipynb) | Mean aggregation, masking graf konteks, training/validation, evaluasi, dan perbandingan baseline. |
+| 3. Baseline MLP | [`Kel7_Graf_Baseline_MLP.ipynb`](notebooks/Kel7_Graf_Baseline_MLP.ipynb) | Dua eksperimen MLP, training/validation, evaluasi, visualisasi, dan checkpoint. |
+| 4. Baseline GraphSAGE | [`Kel7_Graf_Baseline_GraphSAGESatandar.ipynb`](notebooks/Kel7_Graf_Baseline_GraphSAGEStandar.ipynb) | Mean aggregation, masking graf konteks, training/validation, evaluasi, dan perbandingan baseline. |
 | 5. Relation-aware GraphSAGE | [`images/`](images/) | **Dokumentasi arsitektur tersedia**; notebook training dan hasil evaluasinya belum ada dalam snapshot repository yang diperiksa. |
 | 6. Evaluasi final & inferensi | Belum tersedia pada snapshot | Perbandingan akhir tiga model pada test set dan peninjauan kandidat hubungan. |
 
-Notebook baseline yang tersedia memiliki output eksekusi dan tidak menyimpan *error output*. Hal ini tidak menggantikan pengujian reproduktibilitas dari runtime baru.
+Pada snapshot repository yang diperiksa, notebook baseline memiliki output eksekusi dan tidak menyimpan *error output*. Hal ini tidak menggantikan pengujian reproduktibilitas dari runtime baru.
 
 ## Model dan Konfigurasi Baseline
 
@@ -120,7 +122,7 @@ Konfigurasi utama eksperimen baseline terbaik:
 
 ### Relation-aware GraphSAGE
 
-Model utama direncanakan membedakan jenis edge wajib dan alternatif saat agregasi. Repository saat ini memiliki ilustrasi [arsitektur Relation-aware GraphSAGE](images/arsitektur_relation_aware_graphsage.jpeg) dan [ontologi prasyarat](images/ontologi_prasyarat.jpeg), **tetapi belum memuat notebook implementasi atau hasil evaluasi Relation-aware GraphSAGE** dalam snapshot yang diperiksa.
+Model utama direncanakan membedakan jenis edge wajib dan alternatif saat agregasi. Pada snapshot repository yang diperiksa, tersedia ilustrasi [arsitektur Relation-aware GraphSAGE](images/arsitektur_relation_aware_graphsage.jpeg) dan [ontologi prasyarat](images/ontologi_prasyarat.jpeg), **namun notebook implementasi atau hasil evaluasi Relation-aware GraphSAGE belum ditemukan** dalam snapshot yang diperiksa.
 
 ## Hasil Validasi Baseline
 
@@ -173,8 +175,8 @@ UAS-GRAF-SAINS-DATA/
 ├── notebooks/
 │   ├── Kel7_Graf_Preprocessing_EDA.ipynb
 │   ├── Kel7_ Graf_Data_Preparation.ipynb
-│   ├── 03_Baseline_MLP.ipynb
-│   └── 04_Baseline_GraphSAGEStandart.ipynb
+│   ├── Kel7_Graf_Baseline_MLP.ipynb
+│   └── Kel7_Graf_Baseline_GraphSAGEStandar.ipynb
 ├── outputs/                # Hasil audit, tabel metrik, grafik, konfigurasi
 ├── checkpoints/
 │   ├── baseline_mlp_best.pt
@@ -202,7 +204,7 @@ UAS-GRAF-SAINS-DATA/
 1. *Clone* repository dan gunakan Google Colab atau lingkungan Python yang kompatibel.
 2. Pelajari [`data/raw/README.md`](data/raw/README.md) dan [`data/processed/README.md`](data/processed/README.md) untuk skema data, fitur, dan ketentuan konteks graf.
 3. Urutan persiapan data: [`Kel7_Graf_Preprocessing_EDA.ipynb`](notebooks/Kel7_Graf_Preprocessing_EDA.ipynb) → [`Kel7_ Graf_Data_Preparation.ipynb`](notebooks/Kel7_%20Graf_Data_Preparation.ipynb).
-4. Gunakan keluaran pada `data/processed/` untuk menjalankan [`03_Baseline_MLP.ipynb`](notebooks/03_Baseline_MLP.ipynb) dan [`04_Baseline_GraphSAGE.ipynb`](notebooks/04_Baseline_GraphSAGE.ipynb).
+4. Gunakan keluaran pada `data/processed/` untuk menjalankan [`Kel7_Graf_Baseline_MLP.ipynb`](notebooks/Kel7_Graf_Baseline_MLP.ipynb) dan [`Kel7_Graf_Baseline_GraphSAGESatandar.ipynb`](notebooks/Kel7_Graf_Baseline_GraphSAGEStandar.ipynb).
 5. Periksa hasil yang tersimpan pada `outputs/` dan bobot model pada `checkpoints/`.
 
 **Catatan reproduktibilitas:** Notebook disusun untuk eksekusi di Colab, sebagian memasang dependensi dan mengambil repository GitHub secara langsung. Daftar versi environment tahap persiapan tersedia pada [`outputs/requirements-stage1.txt`](outputs/requirements-stage1.txt); file tersebut bukan jaminan bahwa seluruh dependensi untuk setiap notebook telah dikunci secara lengkap. Jangan menggunakan `test_pairs.csv` untuk memilih hyperparameter atau checkpoint.
